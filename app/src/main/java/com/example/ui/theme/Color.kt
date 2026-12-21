@@ -1,0 +1,40 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// CodeSun Ecosystem Brand Tokens (Dark Editorial Studio)
+val CsPrimaryBg = Color(0xFF050706)
+val CsSecondaryBg = Color(0xFF0B100D)
+val CsSurface = Color(0xFF111914)
+val CsSurfaceElevated = Color(0xFF16211A)
+val CsPrimaryGreen = Color(0xFF39F58A)
+val CsSecondaryGreen = Color(0xFF19C76A)
+val CsGreenDim = Color(0x1F39F58A)
+val CsGlassSurfaceDark = Color(0x0FFFFFFF)      // rgba(255,255,255,0.06)
+val CsGlassSurfaceStrongDark = Color(0x17FFFFFF) // rgba(255,255,255,0.09)
+val CsBorderDark = Color(0x1AFFFFFF)            // rgba(255,255,255,0.10)
+val CsBorderGreenDark = Color(0x4039F58A)
+val CsPrimaryTextDark = Color(0xFFF5F7F5)
+val CsSecondaryTextDark = Color(0xFF929D95)
+val CsTertiaryTextDark = Color(0xFF5F6B63)
+
+// CodeSun Light Theme Counterpart (Clean Editorial Studio)
+val CsLightBg = Color(0xFFF5F8F6)
+val CsLightSecondaryBg = Color(0xFFECF2EE)
+val CsLightSurface = Color(0xFFFFFFFF)
+val CsLightSurfaceElevated = Color(0xFFF2F7F4)
+val CsLightPrimaryGreen = Color(0xFF0D9F50)
+val CsLightSecondaryGreen = Color(0xFF0A7D3E)
+val CsGlassSurfaceLight = Color(0xCFFFFFFF)
+val CsBorderLight = Color(0x1A0B150E)
+val CsBorderGreenLight = Color(0x4D0D9F50)
+val CsPrimaryTextLight = Color(0xFF0B140E)
+val CsSecondaryTextLight = Color(0xFF4F5E54)
+val CsTertiaryTextLight = Color(0xFF7B8A80)
+
+// Semantic Status Colors
+val CsError = Color(0xFFFF5C6C)
+val CsErrorContainerDark = Color(0xFF2B1216)
+val CsErrorContainerLight = Color(0xFFFFEBEE)
+val CsWarning = Color(0xFFFFB547)
+val CsInfo = Color(0xFF58C4FF)

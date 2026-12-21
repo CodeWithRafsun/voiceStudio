@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">CodeSun Voice Studio</string>
+    <string name="brand_tagline">Excellence in Every Line.</string>
+    <string name="brand_developer">CodeSun</string>
+    <string name="brand_website">https://codesunorg.vercel.app</string>
+    <string name="app_version_label">1.0.0</string>
+</resources>

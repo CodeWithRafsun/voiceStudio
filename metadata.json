@@ -1,0 +1,6 @@
+{
+  "name": "CodeSun Voice Studio",
+  "description": "Privacy-first AI Voice Generation and Voice Cloning Studio with English and Bangla support, offline Android TTS, waveform visualization, and local audio history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
